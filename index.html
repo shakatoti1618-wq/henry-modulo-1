@@ -15,17 +15,31 @@
 
 <body>
 
-    <header class="header">
+<header class="header">
 
-        <div class="logo">
+    <div class="logo">
 
-            <h1>🐶 Galería de Perritos 🐶</h1>
+        <h1>🐶 Galería de Perritos 🐶</h1>
 
-            <p>tipo de razas de perros</p>
+        <p>tipo de razas de perros</p>
 
+        <!-- BUSCADOR -->
+
+        <div class="buscador">
+
+            <input 
+                type="text" 
+                id="inputBusqueda"
+                placeholder="Buscar raza"
+                onkeyup="manejarBusqueda(event)"
+            >
+
+            
         </div>
 
-    </header>
+    </div>
+
+</header>
 
     <main class="contenedor">
 
@@ -149,7 +163,6 @@
 
                     <p>Conocido por su enorme tamaño, es un perro tranquilo, noble y amistoso. También lo llaman “el gigante amable”.</p>
 
-                </div>
                 </div>
 
             </article>
